@@ -34,6 +34,10 @@ goto Handy/Prefabs then find the HandyRig
 
 drag it into your scene and delete the main camera
 
+### Step 4:
+
+Go to the top bar hover over handy then press HandyTools then press Setup Project
+
 ---
 
 Now you have setup your game to work with handy nice job 👍
