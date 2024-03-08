@@ -6,7 +6,7 @@
 
 Download Required Plugins:
 
-Goto [Photons Website](https://www.photonengine.com)
+Go to [Photons Website](https://www.photonengine.com)
 
 then download the unity asset for photon pun 2
 
